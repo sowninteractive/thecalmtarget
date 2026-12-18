@@ -4,7 +4,7 @@ A survival guide for a hard season. Stoic discipline, CBT tools, Zen attention a
 
 ![The Calm Target](docs/screenshot.png)
 
-**[Read the guide →](https://sowninteractive.github.io/the-calm-target/)**
+**[Read the guide →](https://sowninteractive.github.io/thecalmtarget/)**
 
 ## What it does
 
